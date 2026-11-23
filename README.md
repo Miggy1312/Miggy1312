@@ -29,17 +29,6 @@ Me apasiona transformar ideas en código funcional. Como desarrollador Full Stac
 
 ---
 
----
-
-### 📊 Mis Estadísticas
-
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=Miggy1312&show_icons=true&theme=radical" alt="Estadísticas de Miggy1312" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Miggy1312&layout=compact&theme=radical" alt="Lenguajes más usados" />
-</p>
-
----
-
 ### 📫 Conectemos:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguelangel-martinez-fontalvo)
