@@ -16,7 +16,7 @@ Formado en AI Engineering y apasionado por el desarrollo de agentes inteligentes
 - 🧠 AI Agents, LLMs, RAG y Machine Learning.
 - 💻 Python y desarrollo Backend.
 - 🎓 Actualmente cursando Desarrollo de Aplicaciones Web (DAW).
-- 🚀 Abierto a oportunidades laborales como Junior AI Engineer.
+- 🚀 Abierto a oportunidades laborales como AI Engineer.
 
 ## Stack tecnológico
 
@@ -39,7 +39,7 @@ Formado en AI Engineering y apasionado por el desarrollo de agentes inteligentes
 
 ### Nexova Solutions — Plataforma de IA para RRHH
 
-Proyecto final de AI Engineering desarrollado de forma individual, orientado a la implementación de agentes inteligentes, automatización de procesos y asistencia en flujos de selección de talento mediante sistemas Human-in-the-Loop.
+Proyecto final de AI Engineering enfocado en el desarrollo de agentes inteligentes, la automatización de procesos y la optimización de flujos de selección de talento mediante inteligencia artificial y supervisión humana (Human-in-the-Loop).
 
 `Python` `FastAPI` `Next.js` `TypeScript` `AI Agents`
 
