@@ -1,38 +1,53 @@
-<p align="center">
-  <img src="./assets/banner developer.png" alt="Banner de Miguelangel Martinez" width="100%" />
-</p>
 
-# ¡Hola! Soy Miguelangel Martinez 👋
+<div align="center">
 
-### 🚀 Full Stack Web Developer | 21 años
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0077B6&height=200&section=header&text=Miguelangel%20Martinez&fontSize=40&fontColor=FFFFFF&fontAlignY=35&desc=AI%20Engineer%20%7C%20Python%20Developer&descSize=18&descAlignY=55" width="100%" />
 
-Me apasiona transformar ideas en código funcional. Como desarrollador Full Stack, disfruto tanto diseñando interfaces intuitivas en el Front-end como estructurando arquitecturas robustas en el Back-end. Actualmente busco mi primera oportunidad profesional para aportar valor y seguir creciendo.
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguelangel-martinez-fontalvo/)
+  [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:miguelangelj.mtz@gmail.com)
 
----
+</div>
 
-### 👤 Sobre mí
+## Sobre mí
 
-- **¿Quién soy?** Soy un desarrollador de 21 años con una mentalidad orientada a la resolución de problemas y el aprendizaje continuo.
-- **Mi filosofía:** Creo firmemente en el intercambio de conocimientos. Pienso que la tecnología debe servir para conectar personas y facilitar el acceso al aprendizaje (concepto clave en mi proyecto *Banco del Tiempo*).
-- **¿Qué estoy haciendo ahora?** Perfeccionando mis habilidades en el ecosistema **React + Python** y explorando mejores prácticas en arquitectura de software y optimización de base de datos.
-- **Fuera del código:** Me interesa la educación colaborativa y siempre estoy buscando nuevas herramientas para mejorar la productividad en el desarrollo.
+Formado en AI Engineering y apasionado por el desarrollo de agentes inteligentes y aplicaciones basadas en inteligencia artificial.
 
----
+- 📍 Madrid, España.
+- 🧠 AI Agents, LLMs, RAG y Machine Learning.
+- 💻 Python y desarrollo Backend.
+- 🎓 Actualmente cursando Desarrollo de Aplicaciones Web (DAW).
+- 🚀 Abierto a oportunidades laborales como Junior AI Engineer.
 
-### 🛠️ Tecnologías y Herramientas
+## Stack tecnológico
 
-| Área | Tecnologías |
-| :--- | :--- |
-| **Front-end** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
-| **Back-end** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=google-cloud&logoColor=white) |
-| **Bases de Datos** | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
+**Inteligencia Artificial**
 
----
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-### 📫 Conectemos:
+**Lenguajes y Frameworks**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguelangel-martinez-fontalvo)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mig2k12@gmail.com)
+[![Skills](https://skillicons.dev/icons?i=python,fastapi,ts,js,react,nextjs,tailwind)](https://skillicons.dev)
 
----
-*"El aprendizaje es un proceso constante de intercambio."*
+**Bases de datos y herramientas**
+
+[![Tools](https://skillicons.dev/icons?i=postgres,redis,supabase,docker,git,github)](https://skillicons.dev)
+
+## Proyecto destacado
+
+### Nexova Solutions — Plataforma de IA para RRHH
+
+Proyecto final de AI Engineering desarrollado de forma individual, orientado a la implementación de agentes inteligentes, automatización de procesos y asistencia en flujos de selección de talento mediante sistemas Human-in-the-Loop.
+
+`Python` `FastAPI` `Next.js` `TypeScript` `AI Agents`
+
+## Formación
+
+- **AI Engineering** — 4Geeks Academy | Completado.
+- **Grado Superior en Desarrollo de Aplicaciones Web** — Universae | En curso.
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0077B6&height=80&section=footer" width="100%" />
+</div>
